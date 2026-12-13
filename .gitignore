@@ -1,0 +1,31 @@
+# 작성: 2026-12-13 19:52
+
+# 비밀 정보 — 절대 커밋 금지
+.env
+.env.*
+*.key
+*.pem
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*credentials*
+*.ppk
+*.p12
+*.pfx
+
+# 백업 파일
+*.bak
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# 자동으로 생기는 임시 파일
+.playwright-mcp/
+__pycache__/
+*.pyc
+
+# 운영체제가 만드는 파일
+Thumbs.db
+Desktop.ini
+.DS_Store
