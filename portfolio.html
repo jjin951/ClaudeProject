@@ -11,12 +11,17 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
 <style>
 :root {
-  --ink: #1b2440;
-  --ink-soft: #4a5576;
-  --sky: #dce8f4;
-  --sky-line: #b9cde2;
-  --blue: #2456c7;
+  color-scheme: dark;
+  --page: #111a33;      /* 본문 배경 */
+  --sky: #1a2749;       /* 첫 화면 배경 */
+  --sky-line: #3a4d7a;
+  --ink: #e9effa;       /* 기본 글자 */
+  --ink-soft: #a9b8d8;
+  --blue: #6c9bff;
   --sun: #ffc93c;
+  --sun-mark: #74591a;  /* 제목 뒤 강조 표시 */
+  --contact: #2456c7;   /* 연락처 배경 */
+  --contact-soft: #dce8f4;
   --white: #ffffff;
   --gutter: clamp(1.25rem, 5vw, 4rem);
 }
@@ -25,7 +30,7 @@
 html { scroll-padding-top: 1.5rem; }
 body {
   margin: 0;
-  background: var(--white);
+  background: var(--page);
   color: var(--ink);
   font-family: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   font-size: 1.0625rem;
@@ -36,7 +41,7 @@ body {
 h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 a { color: inherit; }
-:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; box-shadow: 0 0 0 3px var(--ink); }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; box-shadow: 0 0 0 3px var(--page); }
 
 .wrap { max-width: 72rem; margin: 0 auto; padding: 0 var(--gutter); }
 
@@ -102,7 +107,7 @@ a.row:hover .label { text-decoration: underline; text-underline-offset: 0.3em; }
 .job li { position: relative; padding-left: 1.25rem; }
 .job li + li { margin-top: 0.4rem; }
 .job li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.5rem; height: 0.25rem; border-radius: 1px; background: var(--blue); }
-.job:target h3, .work:target h3 { background: linear-gradient(transparent 62%, var(--sun) 62%); width: fit-content; }
+.job:target h3, .work:target h3 { background: linear-gradient(transparent 62%, var(--sun-mark) 62%); width: fit-content; }
 
 /* 프로젝트 */
 .work { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; align-items: center; margin-top: 3.5rem; }
@@ -119,7 +124,7 @@ a.row:hover .label { text-decoration: underline; text-underline-offset: 0.3em; }
 .tools dd { color: var(--ink-soft); }
 
 /* 연락처 */
-.contact { margin-top: clamp(5rem, 10vw, 8rem); padding: clamp(3.5rem, 8vw, 6rem) 0; background: var(--blue); color: var(--white); }
+.contact { margin-top: clamp(5rem, 10vw, 8rem); padding: clamp(3.5rem, 8vw, 6rem) 0; background: var(--contact); color: var(--white); }
 .contact h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.025em; }
 .contact .mail {
   display: inline-block; margin-top: 1.5rem;
@@ -128,7 +133,7 @@ a.row:hover .label { text-decoration: underline; text-underline-offset: 0.3em; }
 }
 .contact .mail:hover { text-decoration-color: var(--sun); }
 .contact dl { display: flex; flex-wrap: wrap; gap: 1.25rem 4rem; margin-top: 2rem; }
-.contact dt { color: var(--sky); }
+.contact dt { color: var(--contact-soft); }
 .contact dd { font-size: 1.2rem; font-weight: 500; }
 
 @media (max-width: 48rem) {
